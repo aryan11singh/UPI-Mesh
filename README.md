@@ -113,7 +113,7 @@ UPI-Mesh/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Shashank17singh/UPI-Mesh.git
+git clone https://github.com/aryan11singh/UPI-Mesh.git
 cd UPI-Mesh
 ```
 
