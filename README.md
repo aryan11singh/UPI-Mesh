@@ -179,4 +179,3 @@ pytest -v
 ## License
 
 MIT - see [LICENSE](LICENSE).
-
